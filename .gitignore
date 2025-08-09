@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.swp
+.python-version
+
+# Virtual Environment
+venv/
+.env/
+.env.local
+
+# Database
+*.db
+*.sqlite3
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Secrets
+config.py
+*.env
+credentials.json
+
+# OS generated
+.DS_Store
+Thumbs.db
